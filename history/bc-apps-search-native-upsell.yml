@@ -1,7 +1,7 @@
 url: https://www.bigcommerce.com/api/algolia/marketplace/apps/apps-feed/?env=production&searchQuery=Native&tierFilter=all&ratingFilter=all&appTypeFilter=all&costPlansFilter=all&compatibleWithFilter=all
 status: up
 code: 200
-responseTime: 250
-lastUpdated: 2026-12-12T12:11:10.547Z
+responseTime: 194
+lastUpdated: 2026-12-13T09:54:42.116Z
 startTime: 2026-03-26T04:22:54.118Z
 generator: Upptime <https://github.com/upptime/upptime>
